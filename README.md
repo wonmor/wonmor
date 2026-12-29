@@ -1,4 +1,7 @@
-<a href="https://johnseong.com"><img src="resources/gallery/banner.jpg" alt="John (Wonmo) Seong, CEO and founder of Orchestr Aerospace Inc" width="100%"></a>
+<h1 align="center">John (Wonmo) Seong</h1>
+
+<p align="center">Founder and CEO of <a href="https://www.orchaero.com">Orchestr Aerospace</a>. GPS-less navigation and quantum computers.<br>
+<sub>Los Angeles and Montréal</sub></p>
 
 <p align="center">
   <a href="https://johnseong.com"><b>johnseong.com</b></a> &nbsp;|&nbsp;
